@@ -10,7 +10,7 @@ First playable blockout: suburban street, player controller, first-/third-person
 - Desktop keyboard and mouse
 
 ## Run
-Open this repository folder in Godot and press F6/F5 once the first playable milestone is present.
+Open this repository folder in Godot 4.x and press F6/F5 to run the current blockout.
 
 ## Controls
 - WASD: move
